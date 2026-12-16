@@ -47,10 +47,10 @@ tests/message.test.js testes automáticos da mensagem
 
 ## Fotografias
 
-Todas as fotos são de peças publicadas por Vanessa de Paula no Marketplace do Facebook,
-com uso autorizado. Foram usadas apenas fotos reais das peças; imagens que parecem geradas
-por computador, artes com texto e preços ficaram de fora. Os textos sobrepostos (telefone,
-medidas, barras do celular) foram removidos apenas por recorte, sem alterar cores ou formas.
+As fotos vêm dos anúncios de Vanessa de Paula no Marketplace do Facebook, com uso autorizado.
+Algumas são fotos de peças reais; outras são as imagens de divulgação dos próprios anúncios.
+Edições feitas apenas no fundo: recorte, remoção de textos, preços, telefones, selos e ícones
+sobrepostos (preenchidos com o fundo ao redor). As peças não foram alteradas.
 Para melhor qualidade, substitua pelos arquivos originais mantendo os mesmos nomes.
 
 ## Testes
@@ -61,7 +61,7 @@ node --test tests/message.test.js
 
 Testes de navegador realizados (Chrome, 1366 px, 768 px, 390 px e 320 px):
 links e botões, filtros do catálogo e da galeria, modal de detalhes, fluxo de orçamento
-completo para cada um dos 7 itens, perguntas específicas por categoria, medidas
+completo para cada um dos 21 itens, perguntas específicas por categoria, medidas
 opcionais, acabamentos (inclusive "Outra cor"), imagem de referência, validação de nome e
 cidade, geração da mensagem e redirecionamento para `wa.me` com a mensagem codificada,
 lightbox, menu mobile e ausência de rolagem horizontal.
